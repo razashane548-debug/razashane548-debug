@@ -4,7 +4,7 @@ Free, accessible Android apps for blind and low-vision users. No ads, no subscri
 
 Apps: Reshu PDF Reader, Reshu Zone, Reshu Status Saver, Reshu Launcher, Drishti screen reader.
 
-Website: https://srstudio.dpdns.org/
+Website: https://sr-studio.pages.dev/
 
 [Follow on WhatsApp](https://whatsapp.com/channel/0029VbE3uodAO7RLnnERvR24)
 
